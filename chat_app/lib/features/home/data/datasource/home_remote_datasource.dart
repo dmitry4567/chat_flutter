@@ -71,7 +71,7 @@ class HomeRemoteDatasourceImpl implements HomeRemoteDataSource {
   Future<List<ProductEntity>> getProducts() async {
     try {
       final response = await apiClient.get(
-        '${AppConstants.dfaMediaIp}/udachny/products.json',
+        '${AppConstants.dfaMediaIp}/products.json',
         options: Options(),
       );
 
