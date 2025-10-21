@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216505792793",
+    "project_id": "dfamedia-dab08",
+    "storage_bucket": "dfamedia-dab08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216505792793:android:5a835f2e731f839aa4ad88",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfjrTt2piTBig6SziPZUmX3W6c0d_rtxY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
